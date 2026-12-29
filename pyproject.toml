@@ -1,0 +1,31 @@
+[project]
+name = "trading-agent"
+version = "0.1.0"
+description = "Hybrid Quant-LLM Decision Support System for Japanese equities (MVP ingestion layer)"
+readme = "README.md"
+authors = [
+    { name = "Shoichi Hatano", email = "shoichi117117117@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "feedparser>=6.0",
+    "pydantic>=2.7",
+    "PyYAML>=6.0",
+    "yfinance>=0.2.40",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src", "src.ingestion"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

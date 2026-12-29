@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/schemas.py
+src/ingestion/__init__.py
+src/ingestion/news.py
+src/ingestion/prices.py
+src/ingestion/run.py
+src/ingestion/store.py
+tests/test_ingestion.py
+trading_agent.egg-info/PKG-INFO
+trading_agent.egg-info/SOURCES.txt
+trading_agent.egg-info/dependency_links.txt
+trading_agent.egg-info/requires.txt
+trading_agent.egg-info/top_level.txt

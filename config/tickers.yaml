@@ -1,0 +1,9 @@
+# Japanese equities universe (Week 1 MVP: single high-liquidity ticker).
+# `search_queries` are keywords used to build Japanese Google News RSS feeds
+# (hl=ja, gl=JP, ceid=JP:ja).
+tickers:
+  - name: Toyota Motor
+    ticker: "7203.T"
+    search_queries:
+      - "7203"
+      - "トヨタ自動車"
